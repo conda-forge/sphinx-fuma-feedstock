@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: sphinx-fuma
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sphinx-fuma/sphinx_fuma-${{ version }}.tar.gz
-  sha256: 12b33304b3395ff30920730f392abc11ce11983d056091b20daf7cb342abce12
+  sha256: 4003b64013034ac8bdb15a28cab1b57f1bf23f3be62a3ba089535cb39bba3bd3
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - python ${{ python_min }}.*
   run:
     - python >=${{ python_min }}
-    - sphinx >=7.2.6,<9
+    - sphinx >=7.2.6,<10
     - sphinx-searchlite
 
 tests:
