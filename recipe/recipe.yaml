@@ -23,7 +23,7 @@ requirements:
     - python ${{ python_min }}.*
   run:
     - python >=${{ python_min }}
-    - sphinx >=7.2.6,<9
+    - sphinx >=7.2.6,<10
     - sphinx-searchlite
 
 tests:
